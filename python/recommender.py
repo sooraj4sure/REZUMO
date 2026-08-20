@@ -145,7 +145,7 @@ def load_corpus():
         gc.collect()
 
         _vectorizer = TfidfVectorizer(
-            max_features=8000, stop_words="english", ngram_range=(1, 2),
+            max_features=4000, stop_words="english", ngram_range=(1, 2),
             min_df=2, sublinear_tf=True, dtype=np.float32,
         )
         _tfidf_mat = _vectorizer.fit_transform(corpus)
