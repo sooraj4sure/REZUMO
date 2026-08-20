@@ -1,7 +1,7 @@
 import re
 import spacy
 
-nlp = spacy.load("en_core_web_md")
+nlp = spacy.load("en_core_web_sm")
 
 SKILL_MAP = {
     "frontend":  ["react","vue","angular","nextjs","tailwind","typescript","javascript","html","css","redux","graphql"],
